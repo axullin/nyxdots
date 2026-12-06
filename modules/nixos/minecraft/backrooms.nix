@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.minecraft =
+  flake.modules.nixos.backrooms =
     {
       config,
       pkgs,

@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop =
+  flake.modules.homeManager.anki =
     { pkgs, ... }:
     {
       nyx.impermanence.directories = [

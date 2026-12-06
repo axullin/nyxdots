@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.core = {
+  flake.modules.nixos.substituters = {
     nix.settings = {
       extra-substituters = [
         "https://nix-community.cachix.org"

@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.desktop = {
+  flake.modules.nixos.wayland = {
     # Wayland env independent of the GPU.
     # Electron stays on XWayland. Wayland + NVIDIA
     # breaks Arduino IDE

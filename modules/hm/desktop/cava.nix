@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop = {
+  flake.modules.homeManager.cava = {
     programs.cava = {
       enable = true;
       settings = {

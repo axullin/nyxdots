@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.printing3d =
+  flake.modules.nixos.bambu-nixos =
     {
       lib,
       config,

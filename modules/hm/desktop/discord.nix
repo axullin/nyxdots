@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop =
+  flake.modules.homeManager.discord-desktop-hm =
     { inputs, ... }:
     {
       imports = [ inputs.nixcord.homeModules.nixcord ];

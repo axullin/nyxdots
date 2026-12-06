@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop =
+  flake.modules.homeManager.theme =
     { pkgs, ... }:
     {
       nyx.impermanence.directories = [ ".config/dconf" ];

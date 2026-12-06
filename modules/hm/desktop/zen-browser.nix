@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop =
+  flake.modules.homeManager.zen-browser =
     { inputs, ... }:
     {
       imports = [ inputs.zen-browser.homeModules.beta ];

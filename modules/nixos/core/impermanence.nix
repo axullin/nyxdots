@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.core =
+  flake.modules.nixos.impermanence-nixos =
     {
       config,
       lib,
@@ -60,6 +60,7 @@
           hideMounts = true;
           directories = [
             "/var/log"
+            # Narrow this blanket persistence after auditing which services need state.
             "/var/lib"
             "/etc/NetworkManager/system-connections"
           ]

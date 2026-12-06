@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.core =
+  flake.modules.homeManager.impermanence-hm =
     {
       config,
       lib,
@@ -26,7 +26,8 @@
       config = {
         nyx.impermanence.directories = [
           "Downloads"
-          "Music"
+          "Audio"
+          "The Unknown"
           "Documents"
           "Videos"
           "Projects"

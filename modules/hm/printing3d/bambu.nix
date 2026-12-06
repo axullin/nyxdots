@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.printing3d =
+  flake.modules.homeManager.bambu-hm =
     {
       pkgs,
       lib,

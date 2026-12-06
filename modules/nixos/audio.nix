@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.hardware =
+  flake.modules.nixos.audio-nixos =
     { pkgs, ... }:
     {
       # Selected audio devices

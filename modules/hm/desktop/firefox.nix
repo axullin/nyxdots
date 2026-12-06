@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop =
+  flake.modules.homeManager.firefox-desktop-hm =
     { inputs, pkgs, ... }:
     let
       addons = (pkgs.extend inputs.firefox-addons.overlays.default).firefox-addons;

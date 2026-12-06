@@ -1,16 +1,28 @@
-# This is my personal NixOS configuration repo
+# nyxdots
 
-Checklist: 
+My personal nixos configuration repo. Feel free to use any of the modules if you want :)
 
--[ ] Implement sops-nix/agenix
+## Hosts
 
--[ ] Configure firefox as my main browser
+| Host | Role |
+|---|---|
+| `nivis` | Main desktop |
+| `proxnix` | Home server |
 
--[ ] Retire the old packages folder
+## Layout
 
--[ ] Choose a desktop shell (noctalia for now)
+Every Nix file under `modules/` is a flake-parts module loaded with `import-tree`. NixOS and Home Manager features are exported separately from `modules/nixos/` and `modules/hm/`; each host selects the features it uses in `hosts/<name>/configuration.nix` and `home.nix`.
 
--[ ] Configure hyprland more (scrolling layout, etc.)
+## Things to do
 
--[ ] ...
-
+- [ ] Build each host and review the result before switching.
+- [ ] Add sops-nix with a separate age identity for each host.
+- [ ] Decide the exact age-key transfer and recovery process before provisioning keys.
+- [ ] Move the playit credential at `/playit/secret.toml` and the password hash to sops-managed secrets.
+- [ ] Confirm the qBittorrent SSH-tunnel workflow and its initial Web UI credentials after the first build.
+- [ ] Audit persisted state on nivis and narrow the current broad `/var/lib` persistence.
+- [ ] Choose backup destinations and schedules for `/persist`, `/mnt/storage`, and `/srv/minecraft`.
+- [ ] Write and test restore steps for each host, including Secure Boot recovery on nivis.
+- [ ] Document safe first installation and disk-layout checks for each host.
+- [ ] Resolve the remaining app and package follow-ups from the private notes after reconciling them with the current branch.
+- [ ] Review this private documentation before deciding whether any of it should be published.

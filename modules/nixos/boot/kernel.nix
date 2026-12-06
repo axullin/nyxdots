@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.boot =
+  flake.modules.nixos.kernel =
     {
       config,
       lib,
@@ -47,12 +47,12 @@
           nix.settings = {
             extra-substituters = [
               # CachyOS Kernel
-              "https://attic.xuyh0120.win/lantian"
+              "https://cache.lantian.pub/lantian"
               "https://cache.xinux.uz"
             ];
             extra-trusted-public-keys = [
               # CachyOS Kernel
-              "lantian:EeAUQ+W+6r7EtwnmYjeVwx5kOGEBpjlBfPlzGlTNvHc="
+              "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
               "cache.xinux.uz:BXCrtqejFjWzWEB9YuGB7X2MV4ttBur1N8BkwQRdH+0="
             ];
           };

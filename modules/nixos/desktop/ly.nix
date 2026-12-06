@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.desktop = {
+  flake.modules.nixos.ly = {
     nyx.impermanence.files = [ "/etc/ly/save.txt" ];
 
     services.displayManager = {

@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.terminal =
+  flake.modules.homeManager.git =
     {
       pkgs,
       ...
@@ -10,7 +10,10 @@
         lazygit
       ];
 
-      nyx.impermanence.directories = [ ".config/gh" ];
+      nyx.impermanence.directories = [
+        ".config/gh"
+        ".config/lazygit"
+      ];
 
       programs.git = {
         enable = true;

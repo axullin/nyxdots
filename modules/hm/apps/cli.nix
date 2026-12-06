@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.apps =
+  flake.modules.homeManager.cli =
     { pkgs, ... }:
     {
       home.packages = with pkgs; [
@@ -9,6 +9,7 @@
         jq
         tree
         unzip
+        unrar
         yazi
         zip
       ];

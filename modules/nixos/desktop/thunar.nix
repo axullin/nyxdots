@@ -1,7 +1,12 @@
 {
-  flake.modules.nixos.desktop =
+  flake.modules.nixos.thunar =
     { pkgs, ... }:
     {
+      nyx.impermanence.home.directories = [
+        ".config/Thunar"
+        ".local/share/Thunar"
+      ];
+
       programs.thunar = {
         enable = true;
         plugins = with pkgs; [

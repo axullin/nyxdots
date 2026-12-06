@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.desktop =
+  flake.modules.nixos.obs-studio =
     { pkgs, ... }:
     {
       nyx.impermanence.home.directories = [ ".config/obs-studio" ];

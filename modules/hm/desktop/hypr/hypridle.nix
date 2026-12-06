@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop =
+  flake.modules.homeManager.hypridle =
     { lib, config, ... }:
     let
       cfg = config.nyx.desktop.hyprland;

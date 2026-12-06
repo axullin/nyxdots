@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.desktop =
+  flake.modules.nixos.davinci-resolve =
     {
       config,
       lib,
@@ -90,8 +90,8 @@
             ''
           );
 
-      # A second nixpkgs, used only by this wrapper. Ollama keeps the system
-      # ROCm 7.2.3. That OpenCL stack's first context wedges this GPU.
+      # Use a second nixpkgs for ROCm 7.1.1. The ROCm 7.2.3 OpenCL stack's
+      # first context wedges this GPU.
       rocmPkgs = import inputs.nixpkgs-rocm711 {
         system = pkgs.stdenv.hostPlatform.system;
         config.allowUnfree = true;

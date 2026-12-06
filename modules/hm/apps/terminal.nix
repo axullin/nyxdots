@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.apps =
+  flake.modules.homeManager.terminal =
     { pkgs, ... }:
     {
       nyx.impermanence.directories = [ ".config/kotofetch" ];

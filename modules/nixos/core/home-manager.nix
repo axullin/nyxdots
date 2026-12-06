@@ -1,12 +1,12 @@
-{ config, ... }:
 {
-  flake.modules.nixos.core =
+  flake.modules.nixos.home-manager-nixos =
     {
       inputs,
       homeManager,
       hostName,
       userName,
       userEmail,
+      flakeModules,
       ...
     }:
     {
@@ -22,14 +22,8 @@
             hostName
             userName
             userEmail
+            flakeModules
             ;
-        };
-
-        users.${userName} = {
-          imports = [
-            config.flake.modules.homeManager.core
-            config.flake.modules.homeManager.${hostName}
-          ];
         };
       };
     };

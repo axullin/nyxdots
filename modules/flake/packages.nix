@@ -1,20 +1,21 @@
 {
-  lib,
   config,
   inputs,
+  lib,
   ...
 }:
+let
+  hosts = import ../../lib/hosts.nix;
+in
 {
   perSystem =
     { pkgs, system, ... }:
     let
-      hostsForSystem = lib.filterAttrs (
-        hostName: _: config.nyx.hosts.${hostName}.system == system
-      ) config.flake.nixosConfigurations;
+      hostPackages = lib.mapAttrs (
+        hostName: _: config.flake.nixosConfigurations.${hostName}.config.system.build.toplevel
+      ) (lib.filterAttrs (_: host: host.system == system) hosts);
     in
     {
-      packages =
-        import ../../pkgs { inherit pkgs inputs; }
-        // lib.mapAttrs (_: host: host.config.system.build.toplevel) hostsForSystem;
+      packages = import ../../pkgs { inherit pkgs inputs; } // hostPackages;
     };
 }

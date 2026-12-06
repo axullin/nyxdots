@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.desktop =
+  flake.modules.nixos.noctalia-nixos =
     {
       config,
       lib,

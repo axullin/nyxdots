@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.modeling =
+  flake.modules.homeManager.blender =
     {
       pkgs,
       lib,
@@ -15,7 +15,10 @@
       };
 
       config = lib.mkIf cfg.enable {
-        nyx.impermanence.directories = [ ".config/blender" ];
+        nyx.impermanence.directories = [
+          ".config/blender"
+          ".local/share/blender"
+        ];
 
         home.packages = with pkgs; [
           blender

@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.core =
+  flake.modules.homeManager.home-manager-hm =
     { userName, ... }:
     {
       programs.home-manager.enable = true;

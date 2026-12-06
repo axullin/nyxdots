@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.terminal =
+  flake.modules.homeManager.nixvim =
     { inputs, ... }:
     {
       imports = [ inputs.nixvim.homeModules.nixvim ];

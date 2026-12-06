@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.gaming =
+  flake.modules.nixos.steam =
     { pkgs, ... }:
     {
       nyx.impermanence.home.directories = [

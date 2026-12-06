@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop = _: {
+  flake.modules.homeManager.spotify-player = _: {
     nyx.impermanence.directories = [ ".cache/spotify-player" ];
 
     programs.spotify-player = {

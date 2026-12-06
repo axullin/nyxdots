@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.hardware =
+  flake.modules.nixos.amdgpu =
     { config, lib, ... }:
     let
       cfg = config.nyx.hardware.amdgpu;

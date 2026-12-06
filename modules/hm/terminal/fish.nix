@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.terminal = {
+  flake.modules.homeManager.fish = {
     nyx.impermanence.directories = [ ".local/share/fish" ];
 
     programs.fish = {

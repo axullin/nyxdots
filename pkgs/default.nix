@@ -1,5 +1,4 @@
-_:
+{ pkgs, ... }:
 {
-  # Custom packages
-  # default = pkgs.callPackage ./default { };
+  longshot-launcher = pkgs.callPackage ./longshot-launcher.nix { };
 }

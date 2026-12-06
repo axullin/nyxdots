@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.desktop =
+  flake.modules.homeManager.tools =
     {
       pkgs,
       lib,
@@ -11,7 +11,10 @@
     in
     {
       config = lib.mkIf cfg.enable {
-        nyx.impermanence.directories = [ ".cache/awww" ];
+        nyx.impermanence.directories = [
+          ".cache/awww"
+          ".config/clipse"
+        ];
 
         home.packages = with pkgs; [
           hyprpicker
@@ -19,6 +22,7 @@
           wl-clipboard
           clipse
           awww
+          brightnessctl
         ];
       };
     };
