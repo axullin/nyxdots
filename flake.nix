@@ -56,6 +56,9 @@
     modpacks.inputs.nixpkgs.follows = "nixpkgs";
     modpacks.inputs.nix-minecraft.follows = "nix-minecraft";
 
+    sops-nix.url = "github:Mic92/sops-nix";
+    sops-nix.inputs.nixpkgs.follows = "nixpkgs";
+
     import-tree.url = "github:vic/import-tree";
     treefmt-nix.url = "github:numtide/treefmt-nix";
     impermanence.url = "github:nix-community/impermanence";

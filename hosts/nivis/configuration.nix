@@ -12,8 +12,10 @@
     secure-boot
     home-manager-nixos
     impermanence-nixos
+    sops-nixos
     nh
     nix
+    nix-ld
     nixpkgs
     substituters
     user

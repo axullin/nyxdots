@@ -39,7 +39,6 @@
           extraGroups = [
             "networkmanager"
             "wheel"
-            "storage"
             "input"
             "video"
           ];

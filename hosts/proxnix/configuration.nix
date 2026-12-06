@@ -11,6 +11,7 @@
     secure-boot
     home-manager-nixos
     impermanence-nixos
+    sops-nixos
     nh
     nix
     nixpkgs

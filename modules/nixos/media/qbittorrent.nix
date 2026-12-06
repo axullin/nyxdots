@@ -12,7 +12,7 @@
     in
     {
       options.nyx.media.qbittorrent = {
-        enable = lib.mkEnableOption "headless qBittorrent with a loopback-only web interface";
+        enable = lib.mkEnableOption "headless qBittorrent with an SSH-tunneled web interface";
 
         downloadDir = lib.mkOption {
           type = lib.types.str;
@@ -44,7 +44,7 @@
             BitTorrent.Session.DefaultSavePath = cfg.downloadDir;
             Preferences.WebUI = {
               Address = "127.0.0.1";
-              LocalHostAuth = false;
+              LocalHostAuth = true;
             };
           };
         };
