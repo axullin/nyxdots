@@ -17,8 +17,9 @@ Every Nix file under `modules/` is a flake-parts module loaded with `import-tree
 
 - [ ] Build each host and review the result before switching.
 - [x] Add sops-nix support with a distinct persistent age-key path per host.
-- [ ] Decide the age-key transfer and recovery process, then provision each host's key.
-- [ ] Add per-host encrypted SOPS files and recipients, then move the playit credential at `/playit/secret.toml` and Nivis's password hash into them.
+- [x] Provision per-host age identities, configure SOPS recipients, and select a separate default secrets file for each host.
+- [ ] Back up both private age keys offline and document the recovery steps.
+- [ ] Encrypt per-host SOPS files, then move the Playit credential at `/playit/secret.toml` and Nivis's password hash into them.
 - [ ] Confirm the qBittorrent SSH-tunnel workflow and its initial Web UI credentials after the first build.
 - [ ] Audit persisted state on nivis and narrow the current broad `/var/lib` persistence.
 - [ ] Choose backup destinations and schedules for `/persist`, `/mnt/storage`, and `/srv/minecraft`.

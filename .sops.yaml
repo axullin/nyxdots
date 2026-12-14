@@ -1,0 +1,5 @@
+creation_rules:
+  - path_regex: secrets/nivis\.yaml$
+    age: age1ckrp28s5as0ehcq7270fj2pg8y3s38gznx083gug5900akc0ddrs07dnq6
+  - path_regex: secrets/proxnix\.yaml$
+    age: age1xcp3zrl9zzhcs3er93au6y937xm3zq07mxgzs8xj5yu96hyl7u9swv7x7e

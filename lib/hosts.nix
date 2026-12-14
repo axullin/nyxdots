@@ -14,4 +14,12 @@
     stable = false;
     module = ../hosts/proxnix;
   };
+
+  zennix = {
+    system = "x86_64-linux";
+    userName = "aksulin";
+    userEmail = "axul.full@gmail.com";
+    stable = false;
+    module = ../hosts/zennix;
+  };
 }

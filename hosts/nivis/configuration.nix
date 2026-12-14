@@ -19,6 +19,7 @@
     nixpkgs
     substituters
     user
+    onepassword-nixos
     davinci-resolve
     flatpak
     fonts
@@ -43,6 +44,7 @@
     ssh
     bambu-nixos
     qemu
+    docker
   ];
 
   home-manager.users.${userName}.imports = [ ./home.nix ];
@@ -96,6 +98,7 @@
     networking.ssh.authorizedKeys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKRAbpkt1DB/15wP2/tqEJNzrZygiQHANiOXxtquLUAn axul.full@gmail.com" # Proxnix
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJSv9RClAbJ9RXzA9UDixha7YoHqV1V32pYbix2Racfn axul.full@gmail.com" # Nivis
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAReT7ZbDkP6UVMJLVQSGQuW2srDotgy8fX/kmbtUgMX termux" # Termux
     ];
   };
 

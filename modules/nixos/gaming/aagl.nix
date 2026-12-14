@@ -27,6 +27,9 @@
       };
 
       config = lib.mkIf cfg.enable {
+        # This host tracks nixos-unstable, ahead of AAGL's current release branch.
+        aagl.enableNixpkgsReleaseBranchCheck = false;
+
         nyx.impermanence.home.directories =
           lib.optional cfg."anime-game-launcher".enable
             ".local/share/anime-game-launcher";

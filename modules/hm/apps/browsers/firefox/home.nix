@@ -14,7 +14,8 @@
       extensions =
         with addons;
         [
-          bitwarden
+          onepassword-password-manager
+          yomitan
           tridactyl
           darkreader
           sponsorblock

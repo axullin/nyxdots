@@ -3,15 +3,17 @@
     { pkgs, ... }:
     {
       nyx.impermanence.directories = [
-        ".cache/spotify"
-        ".config/spotify"
+        ".local/share/okular"
+        ".local/share/kxmlgui6/okular"
       ];
+
+      nyx.impermanence.files = [ ".config/okularrc" ];
 
       home.packages = with pkgs; [
         celluloid
         ffmpeg
         droidcam
-        spotify
+        papers
         vlc
       ];
     };

@@ -1,7 +1,7 @@
 { flakeModules, ... }:
 {
   imports = with flakeModules.homeManager; [
-    bitwarden
+    onepassword-hm
     browsers
     firefox-hm
     firefox-look-hm
@@ -12,8 +12,10 @@
     darkproject-hm
     dev
     gaming
+    kew
     media
     notes
+    notion
     terminal
     discord-hm
     audio-hm
@@ -29,6 +31,8 @@
     noctalia-hm
     rofi
     spotify-player
+    spicetify
+    spotdl
     theme
     longshot
     blender
